@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section name="Workbench">
+	<section name="MavenProjectWizardLocationPage">
+		<list key="location">
+			<item value="C:\Users\gabri\OneDrive\Documentos\U-TAD\U-TAD Clases\Entorno_De_Desarrollo\UD.5 Gestion de proyectos\Eclipse_Maven\JugadorJugger"/>
+			<item value="C:\Users\gabri\OneDrive\Documentos\U-TAD\U-TAD Clases\Entorno_De_Desarrollo\UD.5 Gestion de proyectos\Eclipse_Maven\JugadorJugger\pom.xml"/>
+			<item value="C:\Users\gabri\OneDrive\Documentos\U-TAD\U-TAD Clases\Entorno_De_Desarrollo\UD.5 Gestion de proyectos\Eclipse_Maven\Proyecto-1\pom.xml"/>
+			<item value="C:\Users\gabri\OneDrive\Documentos\U-TAD\U-TAD Clases\Entorno_De_Desarrollo\UD.5 Gestion de proyectos\Eclipse_Maven\simple-eclipse-maven"/>
+		</list>
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+	</section>
+	<section name="MavenProjectWizardArchetypePage">
+		<item key="catalog" value="https://repo1.maven.org/maven2/archetype-catalog.xml"/>
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+	</section>
+	<section name="Maven2ProjectWizardArchifactPage">
+		<list key="package">
+		</list>
+		<list key="groupId">
+		</list>
+		<list key="artifactId">
+		</list>
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+		<list key="version">
+			<item value="0.0.1-SNAPSHOT"/>
+		</list>
+	</section>
+	<section name="MavenProjectWizardArtifactPage">
+		<list key="groupId">
+			<item value="com.u-tad.dawe"/>
+			<item value="com.u-tad"/>
+			<item value="com.utad"/>
+		</list>
+		<list key="name">
+			<item value="ProyectoB_GECC"/>
+			<item value="ProyectoA_GECC"/>
+			<item value="Campañia-juggar"/>
+			<item value="Proyecto-2"/>
+			<item value="Proyecto-1"/>
+			<item value="simpleEclipseMaven"/>
+		</list>
+		<list key="artifactId">
+			<item value="EquipoJugger"/>
+			<item value="JugadorJugger"/>
+			<item value="Campania-jugger"/>
+			<item value="Proyecto-2"/>
+			<item value="Proyecto-1"/>
+			<item value="simple-eclipse-maven"/>
+		</list>
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+		<list key="version">
+			<item value="v1.0"/>
+			<item value="0.0.1-SNAPSHOT"/>
+			<item value="v1"/>
+			<item value="V1"/>
+		</list>
+	</section>
+	<section name="org.eclipse.m2e.core.pom.overview">
+	</section>
+	<section name="org.eclipse.m2e.core.pom.dependencies">
+	</section>
+	<section name="MavenProjectImportWizardPage">
+		<list key="rootDirectory">
+			<item value="C:\Users\gabri\OneDrive\Documentos\U-TAD\U-TAD Clases\Entorno_De_Desarrollo\UD.5 Gestion de proyectos\Eclipse_Maven\simple-eclipse-maven"/>
+		</list>
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+	</section>
+</section>

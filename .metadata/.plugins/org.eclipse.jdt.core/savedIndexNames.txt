@@ -1,0 +1,5 @@
+INDEX VERSION 1.134+C:\Users\gabri\OneDrive\Documentos\U-TAD\U-TAD Clases\Entorno_De_Desarrollo\UD.5 Gestion de proyectos\Eclipse_Maven\.metadata\.plugins\org.eclipse.jdt.core
+1865797976.index
+3896478268.index
+18789902.index
+2615783914.index
